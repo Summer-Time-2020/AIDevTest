@@ -1,0 +1,38 @@
+# API Key Service Configuration
+
+# Redis Configuration
+REDIS_HOST: localhost
+REDIS_PORT: 6379
+REDIS_DB: 0
+REDIS_PASSWORD: ""
+REDIS_POOL_SIZE: 50
+REDIS_TIMEOUT: 5
+
+# Key Configuration
+KEY_PREFIX: "eph_"
+KEY_TTL_MAX: 31536000  # 1 year in seconds
+KEY_MAX_REQUESTS_MAX: 1000000
+
+# Cache Configuration
+CACHE_ENABLED: true
+CACHE_TTL: 60  # Cache TTL in seconds
+CACHE_MAX_SIZE: 10000
+
+# Rate Limit Configuration
+RATE_LIMIT_ENABLED: true
+RATE_LIMIT_ALGORITHM: "token_bucket"
+RATE_LIMIT_PER_IP: 1000  # Requests per 60 seconds
+RATE_LIMIT_PER_KEY: 5000
+RATE_LIMIT_WINDOW: 60  # Time window in seconds
+
+# Cleanup Configuration
+CLEANUP_ENABLED: true
+CLEANUP_INTERVAL: 300  # Cleanup interval in seconds (5 minutes)
+CLEANUP_BATCH_SIZE: 100
+
+# Server Configuration
+SERVER_HOST: "0.0.0.0"
+SERVER_PORT: 8000
+
+# Logging
+LOG_LEVEL: "INFO"
